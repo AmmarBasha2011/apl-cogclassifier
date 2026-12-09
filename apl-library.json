@@ -1,20 +1,20 @@
 {
-  "name": "cogclassifier",
-  "package": "cogclassifier",
-  "version": "1.0.0",
-  "title": "مكتبة cogclassifier — مكتبة cogclassifier للغة APL للغة APL",
-  "description": "مكتبة cogclassifier للغة APL. كلمات عربية للغة APL تلف حزمة cogclassifier.",
-  "entry": "cogclassifier_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cogclassifier"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cogclassifier"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cogclassifier"
+ "name": "cogclassifier",
+ "package": "cogclassifier",
+ "version": "1.0.0",
+ "title": "مكتبة cogclassifier للغة APL",
+ "description": "مكتبة cogclassifier للغة APL. كلمات عربية للغة APL تلف حزمة cogclassifier.",
+ "entry": "cogclassifier_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cogclassifier"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cogclassifier"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cogclassifier"
 }
