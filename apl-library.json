@@ -3,7 +3,7 @@
  "package": "cogclassifier",
  "version": "1.0.0",
  "title": "مكتبة cogclassifier للغة APL",
- "description": "مكتبة cogclassifier للغة APL. كلمات عربية للغة APL تلف حزمة cogclassifier.",
+ "description": "تصنيف تسلسلات بروتينات بدائيات النوى إلى فئات COG بأسماء عربية: تشغيل RpsBlast وقراءة أفضل المطابقات.",
  "entry": "cogclassifier_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
